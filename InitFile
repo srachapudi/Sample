@@ -1,0 +1,21 @@
+# Start fresh
+mkdir demo-repo && cd demo-repo
+git init
+
+# Author identity (run once on your machine; skip if already set)
+git config user.name "Srini Rachapudi"
+git config user.email "srini_rachapudi@yahoo.com"
+
+# Seed files
+printf "# Demo App\n\nVersion 1.0.0\n" > README.md
+echo ".DS_Store\nvenv/\n__pycache__/\n" > .gitignore
+
+# First commit on main
+git add .
+git commit -m "chore: initial commit with README and .gitignore"
+
+# Optional: make sure branch is named main
+git branch -M main
+
+# Tag the baseline release
+git tag -a v1.0.0 -m "Release 1.0.0"
